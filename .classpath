@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="OrangeHRMProject/src/main/java"/>
+	<classpathentry excluding="reporting/" kind="src" path="OrangeHRMProject/src/test/java"/>
+	<classpathentry kind="src" path="OrangeHRMProject/src/test/java/reporting"/>
+	<classpathentry kind="output" path="OrangeHRMProject/target/classes"/>
+</classpath>
